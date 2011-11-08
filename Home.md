@@ -55,9 +55,17 @@
 >返回值
 
 >>json格式
->>>```javascript
+
+>>```javascript
 {
->>>"request":"/statuses/show.json?id=OkBUI7A90Ew",
->>>"error":"你没有通过这个用户的验证"
->>>}
+"request":"/statuses/show.json?id=OkBUI7A90Ew",
+"error":"中文."
+}
+```
+
+>>```javascript
+{
+"request":"/statuses/show.json?id=OkBUI7A90Ew",
+"error":"english."
+}
 ```
