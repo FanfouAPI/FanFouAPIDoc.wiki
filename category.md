@@ -1,3 +1,4 @@
+
 #API Resources
 
 
@@ -40,7 +41,7 @@ blocks 相关API
 </tr>
 
 <tr>
-<td><a href="./blocks.blocking">GET:/blocks/blocking
+<td><a href="./blocks.blocking">GET /blocks/blocking
 </a></td>
 <td>获取用户黑名单列表
 </td>
@@ -81,7 +82,7 @@ users 相关API
 </tr>
 
 <tr>
-<td><a href="./users.show">GET: /users/show
+<td><a href="./users.show">GET /users/show
 </a></td>
 <td>返回好友或未设置隐私用户的信息
 </td>
@@ -177,14 +178,14 @@ saved-searches 相关API
 </tr>
 
 <tr>
-<td><a href="./saved-searches.destroy">POST: /saved_searches/destroy
+<td><a href="./saved-searches.destroy">POST /saved_searches/destroy
 </a></td>
 <td>删除收藏的搜索关键字
 </td>
 </tr>
 
 <tr>
-<td><a href="./saved-searches.show">GET: /saved_searches/show
+<td><a href="./saved-searches.show">GET /saved_searches/show
 </a></td>
 <td>返回搜索关键字的详细信息
 </td>
@@ -258,7 +259,7 @@ followers 相关API
 </tr>
 
 <tr>
-<td><a href="./followers.ids">GET: /followers/ids
+<td><a href="./followers.ids">GET /followers/ids
 </a></td>
 <td>返回用户关注者的id列表
 </td>
@@ -312,7 +313,7 @@ friendships 相关API
 </tr>
 
 <tr>
-<td><a href="./friendships.create">POST:/friendships/create
+<td><a href="./friendships.create">POST /friendships/create
 </a></td>
 <td>添加用户为好友
 </td>
@@ -326,14 +327,14 @@ friendships 相关API
 </tr>
 
 <tr>
-<td><a href="./friendships.exists">GET:/friendships/exists
+<td><a href="./friendships.exists">GET /friendships/exists
 </a></td>
 <td>查询两个用户之间是否有follow关系 如果user_a关注user_b则返回 true, 否则返回false.
 </td>
 </tr>
 
 <tr>
-<td><a href="./friendships.show">GET:/friendships/show
+<td><a href="./friendships.show">GET /friendships/show
 </a></td>
 <td>返回两个用户之间follow关系的详细信息
 </td>
@@ -353,7 +354,7 @@ friends 相关API
 </tr>
 
 <tr>
-<td><a href="./friends.ids">GET: /friends/ids
+<td><a href="./friends.ids">GET /friends/ids
 </a></td>
 <td>返回用户好友的id列表
 </td>
@@ -373,7 +374,7 @@ statuses 相关API
 </tr>
 
 <tr>
-<td><a href="./statuses.destroy">POST: /statuses/destroy
+<td><a href="./statuses.destroy">POST /statuses/destroy
 </a></td>
 <td>删除制定的消息
 </td>
@@ -401,7 +402,7 @@ statuses 相关API
 </tr>
 
 <tr>
-<td><a href="./statuses.followers">GET: /statuses/followers
+<td><a href="./statuses.followers">GET /statuses/followers
 </a></td>
 <td>返回用户的前100个关注者
 </td>
@@ -422,7 +423,7 @@ statuses 相关API
 </tr>
 
 <tr>
-<td><a href="./statuses.friends">GET: /statuses/friends
+<td><a href="./statuses.friends">GET /statuses/friends
 </a></td>
 <td>返回用户的前100个好友
 </td>
@@ -436,7 +437,7 @@ statuses 相关API
 </tr>
 
 <tr>
-<td><a href="./statuses.show">GET: /statuses/show
+<td><a href="./statuses.show">GET /statuses/show
 </a></td>
 <td>返回好友或未设置隐私用户的某条消息
 </td>
