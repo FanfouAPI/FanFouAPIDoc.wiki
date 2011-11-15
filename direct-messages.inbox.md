@@ -72,7 +72,7 @@
 
     * json格式
 
-        返回一个由`direct message object`组成的数组，`direct message object`的格式参见[[direct_messages.new]]
+        返回一个由`direct message object`组成的数组，`direct message object`的格式参见[[direct-messages.new]]
 
             {
                 direct_message_0,
