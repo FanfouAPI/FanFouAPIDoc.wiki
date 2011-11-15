@@ -1,4 +1,4 @@
-#POST: /direct_messages/destroy
+#POST /direct_messages/destroy
 
 删除某条私信
 

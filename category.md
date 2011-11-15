@@ -457,7 +457,7 @@ direct-messages 相关API
 </tr>
 
 <tr>
-<td><a href="./direct-messages.destroy">POST: /direct_messages/destroy
+<td><a href="./direct-messages.destroy">POST /direct_messages/destroy
 </a></td>
 <td>删除某条私信
 </td>
