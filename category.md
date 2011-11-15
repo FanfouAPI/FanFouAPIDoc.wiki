@@ -1,4 +1,3 @@
-
 #API Resources
 
 
@@ -16,7 +15,7 @@ search related apis.
 </tr>
 
 <tr>
-<td>GET /search/public_timeline
+<td><a href="../users.show">GET /search/public_timeline</a>
 </td>
 <td>搜索全站消息(未设置隐私用户的消息)
 </td>
