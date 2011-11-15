@@ -218,7 +218,7 @@
     <tr>
         <td>user</td>
         <td>object</td>
-        <td>发送此消息之用户信息, 详情参见<a href="../user/show">User Show</a></td>
+        <td>发送此消息之用户信息, 详情参见<a href="./users.show">User Show</a></td>
     </tr>
     <tr>
         <td>photo</td>
