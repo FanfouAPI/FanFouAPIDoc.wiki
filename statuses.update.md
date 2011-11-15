@@ -76,4 +76,4 @@
 
     * json格式
 
-        返回发送完成的消息，详细格式参见[[status show]](/statuses/show)
+        返回发送完成的消息，详细格式参见[statuses.show]('./statuses.show')

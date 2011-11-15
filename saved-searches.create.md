@@ -44,4 +44,4 @@
 
     * json格式
 
-        返回一个`saved search object`，`saved search object`的格式参见[[saved_searches create]](/saved_searches/create)
+        返回一个`saved search object`，`saved search object`的格式参见[saved_searches.create]]('./saved_searches.create')

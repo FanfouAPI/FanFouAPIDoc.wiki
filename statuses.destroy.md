@@ -1,5 +1,7 @@
 #POST: /statuses/destroy
 
+删除制定的消息
+
 ##路径
 
     http://api.fanfou.com/statuses/destroy.[json|xml|rss]
@@ -60,4 +62,4 @@
 
     * json格式
 
-    被删除消息的详细内容，消息格式参见[[status show]](/statuses/show)
+    被删除消息的详细内容，消息格式参见[statuses.show]]('./statuses.show')

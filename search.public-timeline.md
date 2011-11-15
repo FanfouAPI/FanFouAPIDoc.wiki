@@ -80,7 +80,7 @@
 
     * json格式
 
-        返回一个由`status object`组成的数组，`status object`的格式参见[[status show]](/statuses/show)
+        返回一个由`status object`组成的数组，`status object`的格式参见[statuses.show]]('./statuses.show')
 
             {
                 status_0,

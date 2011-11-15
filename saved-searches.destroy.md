@@ -46,4 +46,4 @@
 
     * json格式
 
-    被删除关键字的详细内容，关键字格式参见[[saved_searches create]](/saved_searches/create)
+    被删除关键字的详细内容，关键字格式参见[saved_searches.create]]('./saved_searches.create')

@@ -36,4 +36,4 @@
  
     * json格式
  
-        被取消关注用户的详细信息,格式参见[users show](/users/show)
+        被取消关注用户的详细信息,格式参见[users.show]('./users.show')

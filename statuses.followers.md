@@ -52,7 +52,7 @@
 
     * json格式
 
-        返回一个由用户的详细信息组成的数组，用户的详细信息格式参见[[users show]](/users/show)
+        返回一个由用户的详细信息组成的数组，用户的详细信息格式参见[users.show]]('./users.show')
 
             {
                 user_0,
