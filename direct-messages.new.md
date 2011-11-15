@@ -68,7 +68,7 @@
 
     * json格式
 
-        已发送私信的详细内容，私信格式参见[[direct_messages new]](/direct_messages/new)
+        已发送私信的详细内容，私信格式参见示例
 
 ##示例
 

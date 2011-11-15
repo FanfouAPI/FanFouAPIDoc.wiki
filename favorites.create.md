@@ -58,4 +58,4 @@
 
     * json格式
 
-    被收藏消息的详细内容，消息格式参见[[statuses show]]
+    被收藏消息的详细内容，消息格式参见[[statuses.show]]
