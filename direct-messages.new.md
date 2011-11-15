@@ -188,11 +188,11 @@
     <tr>
         <td>sender</td>
         <td>object</td>
-        <td>发出私信的用户信息, 详情参见<a href="../user/show">User Show</a></td>
+        <td>发出私信的用户信息, 详情参见<a href="./users.show">User Show</a></td>
     </tr>
     <tr>
         <td>recipient</td>
         <td>object</td>
-        <td>收到私信的用户信息, 详情参见<a href="../user/show">User Show</a></td>
+        <td>收到私信的用户信息, 详情参见<a href="./users.show">User Show</a></td>
     </tr>
 </table>

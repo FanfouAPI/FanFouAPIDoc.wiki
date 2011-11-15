@@ -32,7 +32,7 @@
 
     * json格式
 
-        返回一个由`saved search object`组成的数组，`saved search object`的格式参见[saved_searches.create]]('./saved_searches.create')
+        返回一个由`saved search object`组成的数组，`saved search object`的格式参见[[saved_searches.create]]
 
             {
                 saved_search_0,

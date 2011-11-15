@@ -46,4 +46,4 @@
 
     * json格式
 
-        被删除私信的详细内容，私信格式参见[direct_messages.new]('./direct-messages.new')
+        被删除私信的详细内容，私信格式参见[[direct_messages.new]]

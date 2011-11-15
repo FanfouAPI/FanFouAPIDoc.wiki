@@ -36,4 +36,4 @@
  
 	* json格式
 
-        被拉黑用户详细信息，格式参见[[users show]](/users/show)
+        被拉黑用户详细信息，格式参见[[users.show]]

@@ -44,4 +44,4 @@
  
 	* json格式
 
-        新添加好友的详细信息，格式参见[users.show]('./users.show')
+        新添加好友的详细信息，格式参见[[users.show]]

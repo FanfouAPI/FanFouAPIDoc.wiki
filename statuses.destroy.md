@@ -62,4 +62,4 @@
 
     * json格式
 
-    被删除消息的详细内容，消息格式参见[statuses.show]]('./statuses.show')
+    被删除消息的详细内容，消息格式参见[[statuses.show]]

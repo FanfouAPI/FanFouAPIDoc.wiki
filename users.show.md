@@ -242,7 +242,7 @@
     <tr>
         <td>status</td>
         <td>object</td>
-        <td>用户发出的最后一条消息，其中各个字段参照<a href="/statuses/show">Statuses Show</a>中对应字段的解释</a></td>
+        <td>用户发出的最后一条消息，其中各个字段参照<a href="./statuses.show">Statuses Show</a>中对应字段的解释</a></td>
     </tr>
 
 </table>
