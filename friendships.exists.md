@@ -1,4 +1,4 @@
-#GET:/friendships/exists
+#GET /friendships/exists
 
 查询两个用户之间是否有follow关系 如果user_a关注user_b则返回 true, 否则返回false.
 

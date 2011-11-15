@@ -1,4 +1,4 @@
-#POST: /saved_searches/destroy
+#POST /saved_searches/destroy
 
 删除收藏的搜索关键字
 

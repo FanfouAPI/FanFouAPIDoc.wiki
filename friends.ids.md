@@ -1,4 +1,4 @@
-#GET: /friends/ids
+#GET /friends/ids
 
 返回用户好友的id列表
 

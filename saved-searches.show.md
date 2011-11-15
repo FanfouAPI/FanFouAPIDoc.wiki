@@ -1,4 +1,4 @@
-#GET: /saved_searches/show
+#GET /saved_searches/show
 
 返回搜索关键字的详细信息
 

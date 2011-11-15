@@ -1,4 +1,4 @@
-#GET: /followers/ids
+#GET /followers/ids
 
 返回用户关注者的id列表
 

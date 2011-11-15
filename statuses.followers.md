@@ -1,4 +1,4 @@
-#GET: /statuses/followers
+#GET /statuses/followers
 
 返回用户的前100个关注者
 

@@ -1,4 +1,4 @@
-#POST:/friendships/create
+#POST /friendships/create
 
 添加用户为好友
 

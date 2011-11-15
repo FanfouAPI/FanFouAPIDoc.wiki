@@ -1,4 +1,4 @@
-#GET: /users/show
+#GET /users/show
 
 返回好友或未设置隐私用户的信息
 

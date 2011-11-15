@@ -1,4 +1,4 @@
-#GET:/friendships/show
+#GET /friendships/show
 
 返回两个用户之间follow关系的详细信息
 

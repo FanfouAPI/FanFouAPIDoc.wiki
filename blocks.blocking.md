@@ -1,4 +1,4 @@
-#GET:/blocks/blocking
+#GET /blocks/blocking
 
 获取用户黑名单列表
 

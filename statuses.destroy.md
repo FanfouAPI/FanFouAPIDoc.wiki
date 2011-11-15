@@ -1,4 +1,4 @@
-#POST: /statuses/destroy
+#POST /statuses/destroy
 
 删除制定的消息
 

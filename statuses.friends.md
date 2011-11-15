@@ -1,4 +1,4 @@
-#GET: /statuses/friends
+#GET /statuses/friends
 
 返回用户的前100个好友
 

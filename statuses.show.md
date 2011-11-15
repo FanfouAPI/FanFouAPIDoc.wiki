@@ -1,4 +1,4 @@
-#GET: /statuses/show
+#GET /statuses/show
 
 返回好友或未设置隐私用户的某条消息
 
