@@ -150,6 +150,13 @@ account 相关API
 </td>
 </tr>
 
+<tr>
+<td><a href="wiki/account.notification">GET /account/notification
+</a></td>
+<td>返回未读的mentsions, direct message 以及关注请求数量
+</td>
+</tr>
+
 </table>
 
 
