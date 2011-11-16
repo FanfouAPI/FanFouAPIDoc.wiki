@@ -1,4 +1,4 @@
-#POST: /account/update_profile
+#POST /account/update_profile
 
 通过 API 更新用户资料
 
@@ -31,6 +31,14 @@
 
 - 字段说明: 可选
 
+###callback
+
+- 格式: callback=javascript函数名
+
+- 作用: 当使用json格式时,生成的json对象将作为参数传给指定的javascript函数
+
+- 字段说明: 可选
+
 ###location
 
 - 作用：指定所在地位置
@@ -57,10 +65,21 @@
 
 ##返回值：
 
-成功
+###成功
 
-- HTTP Status Code
+返回用户信息
 
+    - HTTP Status Code
         `200 OK HTTP/1.1`
-	
-失败
+
+    - 返回值
+
+        * json格式
+       
+        返回 user json 格式参见 [[users/show]]
+            
+
+###失败
+
+    - HTTP Status Code
+        `401 Unauthorized HTTP/1.1`

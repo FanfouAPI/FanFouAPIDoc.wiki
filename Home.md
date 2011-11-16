@@ -102,56 +102,49 @@ account 相关API
 </tr>
 
 <tr>
-<td><a href="./account.verify-credentials">GET/POST: /account/verify_credentials
+<td><a href="./account.verify-credentials">GET/POST /account/verify_credentials
 </a></td>
 <td>检查用户名密码是否正确
 </td>
 </tr>
 
 <tr>
-<td><a href="./account.find-friends">POST: /account/find_friends
+<td><a href="./account.update-location">POST /account/update_location
 </a></td>
-<td>通过手机通讯录查找好友
+<td>通过 API 更新用户地理位置
 </td>
 </tr>
 
 <tr>
-<td><a href="./account.update-location">POST account/update_location
-</a></td>
-<td>更新用户地理位置
-</td>
-</tr>
-
-<tr>
-<td><a href="./account.update-profile-colors">POST: /account/update_profile_colors
+<td><a href="./account.update-profile-colors">POST /account/update_profile_colors
 </a></td>
 <td>通过 API 更新用户自定义颜色
 </td>
 </tr>
 
 <tr>
-<td><a href="./account.update-profile-image">GET: /account/update_profile_image
+<td><a href="./account.update-profile-image">GET /account/update_profile_image
 </a></td>
 <td>通过 API 更新用户头像
 </td>
 </tr>
 
 <tr>
-<td><a href="./account.update-profile-background-image">POST: /account/update_profile_background_image
+<td><a href="./account.update-profile-background-image">POST /account/update_profile_background_image
 </a></td>
 <td>通过 API 更新用户自定义背景图片
 </td>
 </tr>
 
 <tr>
-<td><a href="./account.rate-limit-status">GET: /account/rate_limit_status
+<td><a href="./account.rate-limit-status">GET /account/rate_limit_status
 </a></td>
 <td>获取 API 限制
 </td>
 </tr>
 
 <tr>
-<td><a href="./account.update-profile">POST: /account/update_profile
+<td><a href="./account.update-profile">POST /account/update_profile
 </a></td>
 <td>通过 API 更新用户资料
 </td>

@@ -205,6 +205,24 @@
         <td>string</td>
         <td>回复的用户id</td>
     </tr>
+
+    <tr>
+        <td>repost_status_id</td>
+        <td>string</td>
+        <td>转发的消息id</td>
+    </tr>
+    <tr>
+        <td>repost_user_id</td>
+        <td>string</td>
+        <td>转发的用户id</td>
+    </tr>
+
+    <tr>
+        <td>location</td>
+        <td>string</td>
+        <td>消息的位置，格式可能是"北京 朝阳区"也可能是"234.333,47.9"</td>
+    </tr>
+
     <tr>
         <td>favorited</td>
         <td>boolean</td>

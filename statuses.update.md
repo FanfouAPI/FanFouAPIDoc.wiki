@@ -40,6 +40,14 @@
 
 - 字段说明: 可选
 
+###repost\_status\_id
+
+- 作用: 转发的消息id
+
+- 格式: `repost_status_id=msg_id`
+
+- 字段说明: 可选
+
 ###source
 
 - 作用: 消息来源

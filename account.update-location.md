@@ -1,28 +1,84 @@
-#POST account/update_location
+#POST /account/update_location
 
-更新用户地理位置
+通过 API 更新用户地理位置
 
-路径
+##路径
 
-http://api.fanfou.com/account/update_location
+	http://api.fanfou.com/account/update_location.[json|xml]
 
-调用方法
+##调用方法
+	
+	POST
 
-POST
+##条件限制
 
-结果格式
+	需要登陆
 
-json, xml
+##参数： 
 
-前置条件
+###url
 
-需要登陆
+- 作用：指定自定义网址
+- 格式：URL
+- 字段说明：可选
 
-参数： 
-location 位置
+###mode
 
-返回值：
+- 作用: 当`mode=default`(默认)时,返回消息中用户信息包含用户自定义profile
 
-成功：返回用户信息
-    
-失败：返回错误信息
+- 格式: `mode=mode_str`
+
+- 字段说明: 可选
+
+###callback
+
+- 格式: callback=javascript函数名
+
+- 作用: 当使用json格式时,生成的json对象将作为参数传给指定的javascript函数
+
+- 字段说明: 可选
+
+###location
+
+- 作用：指定所在地位置
+- 格式：字符串
+- 字段说明：可选
+
+###description 
+
+- 作用：指定自述
+- 格式：字符串
+- 字段说明：可选
+
+###name
+
+- 作用：指定姓名
+- 格式：字符串
+- 字段说明： 可选
+
+###email 
+
+- 作用：指定电子邮件
+- 格式：字符串
+- 字段说明： 可选
+
+##返回值：
+
+###成功
+
+返回用户信息
+
+    - HTTP Status Code
+        `200 OK HTTP/1.1`
+
+    - 返回值
+
+        * json格式
+       
+        返回 user json 格式参见 [[users/show]]
+            
+
+###失败
+
+    - HTTP Status Code
+        `401 Unauthorized HTTP/1.1`
