@@ -24,6 +24,14 @@
 
 - 字段说明: 必需
 
+###mode
+
+- 作用: 当`mode=default`(默认)时,返回消息中用户信息包含用户自定义profile.`mode=lite`, profile不会包含在返回信息中
+
+- 格式: `mode=[default|lite]`
+
+- 字段说明: 可选
+
 ##返回结果
 
 ###成功

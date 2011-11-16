@@ -48,6 +48,14 @@
 
 - 字段说明: 可选, 最多30个字符, 使用'地点名称' 或 '一个半角逗号分隔的经纬度坐标'。如：`北京市海淀区` 或者 `39.9594049,116.298419`
 
+###mode
+
+- 作用: 当`mode=default`(默认)时,返回消息中用户信息包含用户自定义profile.`mode=lite`, profile不会包含在返回信息中
+
+- 格式: `mode=[default|lite]`
+
+- 字段说明: 可选
+
 ###callback
 
 - 格式: `callback=javascript`函数名

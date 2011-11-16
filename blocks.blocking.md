@@ -1,6 +1,6 @@
 #GET /blocks/blocking
 
-获取用户黑名单列表
+获取黑名单上用户资料
 
 ##路径
 
@@ -18,9 +18,9 @@
 
 ###mode
 
-- 作用: 当`mode=default`(默认)时,返回消息中用户信息包含用户自定义profile
+- 作用: 当`mode=default`(默认)时,返回消息中用户信息包含用户自定义profile.`mode=lite`, profile不会包含在返回信息中
 
-- 格式: `mode=mode_str`
+- 格式: `mode=[default|lite]`
 
 - 字段说明: 可选
 
@@ -52,7 +52,7 @@
  
 	* json格式
  
-        返回一个由用户的详细信息组成的数组，用户的详细信息格式参见[[users.show]]
+        返回一个由被拉黑用户的详细信息组成的数组，用户的详细信息格式参见[[users.show]]
 
             {
                 user_0,

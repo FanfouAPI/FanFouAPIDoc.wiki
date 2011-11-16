@@ -44,10 +44,10 @@
 
 返回用户信息
 
-    - HTTP Status Code
-        `200 OK HTTP/1.1`
+- HTTP Status Code
+    `200 OK HTTP/1.1`
 
-    - 返回值
+- 返回值
 
         * json格式
        
@@ -55,7 +55,7 @@
             
 		
 ###失败
-		
+    
 
-    - HTTP Status Code
-        `401 Unauthorized HTTP/1.1`
+- HTTP Status Code
+    `401 Unauthorized HTTP/1.1`
