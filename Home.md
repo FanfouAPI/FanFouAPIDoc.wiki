@@ -43,7 +43,7 @@ blocks 相关API
 <tr>
 <td><a href="wiki/blocks.blocking">GET /blocks/blocking
 </a></td>
-<td>获取用户黑名单列表
+<td>获取黑名单上用户资料
 </td>
 </tr>
 
@@ -112,27 +112,6 @@ account 相关API
 <td><a href="wiki/account.update-location">POST /account/update_location
 </a></td>
 <td>通过 API 更新用户地理位置
-</td>
-</tr>
-
-<tr>
-<td><a href="wiki/account.update-profile-colors">POST /account/update_profile_colors
-</a></td>
-<td>通过 API 更新用户自定义颜色
-</td>
-</tr>
-
-<tr>
-<td><a href="wiki/account.update-profile-image">GET /account/update_profile_image
-</a></td>
-<td>通过 API 更新用户头像
-</td>
-</tr>
-
-<tr>
-<td><a href="wiki/account.update-profile-background-image">POST /account/update_profile_background_image
-</a></td>
-<td>通过 API 更新用户自定义背景图片
 </td>
 </tr>
 

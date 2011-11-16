@@ -33,7 +33,12 @@
     `200 OK HTTP/1.1`
 
     ```javascript
-        {"reset_time":"Mon Nov 14 08:57:28 +0000 2011","remaining_hits":150,"hourly_limit":150,"reset_time_in_seconds":1321261048}
+    {
+        "reset_time": "Mon Nov 14 08:57:28 +0000 2011",
+        "remaining_hits": 150,
+        "hourly_limit": 150,
+        "reset_time_in_seconds": 1321261048
+    }
     ```
 
 失败
