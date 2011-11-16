@@ -45,7 +45,7 @@
 
         * json格式
        
-        返回 user json 格式参见 [[users/show]]
+        返回 user json 格式参见 [[users.show]]
             
 
 ###失败
