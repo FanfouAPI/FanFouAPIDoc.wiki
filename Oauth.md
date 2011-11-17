@@ -1,7 +1,6 @@
 饭否API OAuth认证
 =====
-使用饭否OAuth需要在[v2ex](http://www.v2ex.com/go/fanfou)发帖申请一个饭否应用，获得批准后，可以在 http://fanfou.com/apps 看到应用的详细信息, 其中Consumer Key以及Consumer Se\
-cret是应用独有的，Consumer Secret只参与签名，请勿作为请求直接发出.
+使用饭否OAuth需要在[v2ex](http://www.v2ex.com/go/fanfou)发帖申请一个饭否应用，获得批准后，可以在 http://fanfou.com/apps 看到应用的详细信息, 其中Consumer Key以及Consumer Secret是应用独有的，Consumer Secret只参与签名，请勿作为请求直接发出.
 
 认证流程和访问流程
 -------
