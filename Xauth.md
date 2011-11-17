@@ -7,7 +7,7 @@ xAuth是[[OAuth]]的简化版本，主要为了解决各种客户端的跳转难
 
 XAuth 流程
 -------
-oAuth验证要使用三个URL, request_token, authorize以及access_token, xAuth验证则只保留最后一个，access_token. 只是额外增加了三个字段作为XAuth的参数
+OAuth验证要使用三个URL, request_token, authorize以及access_token, xAuth验证则只保留最后一个，access_token. 只是额外增加了三个字段作为XAuth的参数
 
 x_auth_username: 用户名字段，可以传递饭否登录名以及登录邮件
 x_auth_password: 密码字段，目前只支持明文方式
