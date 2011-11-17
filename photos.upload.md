@@ -22,7 +22,7 @@
 
 - 格式: `photo=photo_file_content`
 
-- 字段说明: 必选, Ref [RFC 1867](http://www.ietf.org/rfc/rfc1867.txt)
+- 字段说明: 必选, 参考: [RFC 1867](http://www.ietf.org/rfc/rfc1867.txt)
 
 ###status
 
@@ -58,9 +58,9 @@
 
 ###callback
 
-- 格式: `callback=javascript`函数名
-
 - 作用: 当使用json格式时,生成的json对象将作为参数传给指定的javascript函数
+
+- 格式: `callback=javascript`函数名
 
 - 字段说明: 可选
 

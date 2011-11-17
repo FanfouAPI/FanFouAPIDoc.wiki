@@ -4,7 +4,7 @@
 
 ##路径
 
-    http://api.fanfou.com/statuses/favorites/create/id.[json|xml|rss]
+    http://api.fanfou.com/statuses/favorites/create/:id.[json|xml|rss]
 
 ##调用方法
 
@@ -12,11 +12,13 @@
 
 ##参数：
 
+###POST 数据或者URL中的参数
+
 ###id
 
 - 作用: 目标消息的id
 
-- 格式: `http://api.fanfou.com/statuses/favorites/create/id.[json|xml|rss]`
+- 格式: `http://api.fanfou.com/statuses/favorites/create/:id.[json|xml|rss]`
 
 - 字段说明: 必选
 
@@ -38,9 +40,9 @@
 
 ###callback
 
-- 格式: callback=javascript函数名
-
 - 作用: 当使用json格式时,生成的json对象将作为参数传给指定的javascript函数
+
+- 格式: callback=javascript函数名
 
 - 字段说明: 可选
 

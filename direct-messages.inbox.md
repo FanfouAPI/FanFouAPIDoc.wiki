@@ -18,7 +18,7 @@
 
 - 格式: `count=msg_count`
 
-- 字段说明: 可选, count in [1, 20]
+- 字段说明: 可选, count 取值范围1至20
 
 ###page
 
@@ -54,9 +54,9 @@
 
 ###callback
 
-- 格式: `callback=javascript`函数名
-
 - 作用: 当使用json格式时,生成的json对象将作为参数传给指定的javascript函数
+
+- 格式: `callback=javascript`函数名
 
 - 字段说明: 可选
 
