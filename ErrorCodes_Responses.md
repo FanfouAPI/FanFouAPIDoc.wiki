@@ -1,6 +1,6 @@
 #错误代码和返回值
 
-##HTTP Status Codes
+## HTTP Status Codes
 
 饭否API会根据不同的请求返回对应的[HTTP Status Codes]('http://en.wikipedia.org/wiki/List_of_HTTP_status_codes'). 各种返回值如下：
 
