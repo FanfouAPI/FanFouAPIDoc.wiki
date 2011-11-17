@@ -132,7 +132,7 @@ account 相关API
 <tr>
 <td><a href="wiki/account.notification">GET /account/notification
 </a></td>
-<td>返回未读的mentsions, direct message 以及关注请求数量
+<td>返回未读的mentions, direct message 以及关注请求数量
 </td>
 </tr>
 
@@ -355,12 +355,19 @@ statuses 相关API
 <tr>
 <td><a href="wiki/statuses.destroy">POST /statuses/destroy
 </a></td>
-<td>删除制定的消息
+<td>删除指定的消息
 </td>
 </tr>
 
 <tr>
 <td><a href="wiki/statuses.friends-timeline">GET /statuses/friends_timeline
+</a></td>
+<td>显示指定用户好友的20条消息(未设置隐私用户和登录用户好友的消息)
+</td>
+</tr>
+
+<tr>
+<td><a href="wiki/statuses.home-timeline">GET /statuses/home_timeline
 </a></td>
 <td>显示指定用户好友的20条消息(未设置隐私用户和登录用户好友的消息)
 </td>
@@ -459,7 +466,7 @@ direct-messages 相关API
 <tr>
 <td><a href="wiki/direct-messages.sent">GET /direct_messages/sent
 </a></td>
-<td>显示20条发件箱中的私信
+<td>显示发件箱中的私信
 </td>
 </tr>
 

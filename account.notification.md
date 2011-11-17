@@ -1,6 +1,6 @@
 #GET /account/notification
 
-返回未读的mentsions, direct message 以及关注请求数量
+返回未读的mentions, direct message 以及关注请求数量
 
 ##路径
 
