@@ -369,7 +369,7 @@ statuses 相关API
 <tr>
 <td><a href="wiki/statuses.home-timeline">GET /statuses/home_timeline
 </a></td>
-<td>显示指定用户好友的20条消息(未设置隐私用户和登录用户好友的消息)
+<td>显示指定用户及其好友的消息(未设置隐私用户和登录用户好友的消息)
 </td>
 </tr>
 
@@ -472,3 +472,7 @@ direct-messages 相关API
 
 </table>
 
+
+## 错误代码和返回值
+
+[[ErrorCodes_Responses]]
