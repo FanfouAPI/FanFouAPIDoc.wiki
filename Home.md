@@ -11,4 +11,5 @@
 
 API文档
 -----
+饭否API调用的详细文档见
 [[Apicategory]]
