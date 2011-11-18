@@ -16,21 +16,21 @@
 
 ##参数:
 
-###source_screen_name
+###source_login_name
 
-- 作用: 指定第一个用户的screen_name
+- 作用: 指定第一个用户的login_name
 
-- 格式: `source_screen_name=screen_name`
+- 格式: `source_login_name=login_name`
 
-- 字段说明: source_screen_name/source_id必选其一
+- 字段说明: source_login_name/source_id必选其一
 
-###target_screen_name
+###target_login_name
 
-- 作用: 指定第二个用户的screen_name
+- 作用: 指定第二个用户的login_name
 
-- 格式: `target_screen_name=screen_name`
+- 格式: `target_login_name=login_name`
 
-- 字段说明: target_screen_name/target_id必选其一
+- 字段说明: target_login_name/target_id必选其一
 
 ###source_id
 
@@ -38,7 +38,7 @@
 
 - 格式: `source_id=screen_id`
 
-- 字段说明: source_screen_name/source_id必选其一
+- 字段说明: source_login_name/source_id必选其一
 
 ###target_id
 
@@ -46,7 +46,7 @@
 
 - 格式: `target_id=screen_id`
 
-- 字段说明: target_screen_name/target_id必选其一
+- 字段说明: target_login_name/target_id必选其一
 
 ##返回结果
 
@@ -64,7 +64,7 @@
 
 ##示例
 
-``GET http://api.fanfou.com/friendships/show.json?source_screen_name=test&target_screen_name=debug``
+``GET http://api.fanfou.com/friendships/show.json?source_login_name=test&target_login_name=debug``
 
     {
         "relationship":{"source":{"id":"test",
