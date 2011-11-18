@@ -18,7 +18,7 @@
 
 - 格式: `http://api.fanfou.com/favorites/list/id.[json|xml|rss]`
 
-- 字段说明: 必选
+- 字段说明: 可选
 
 ###count
 

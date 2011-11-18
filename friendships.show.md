@@ -18,15 +18,35 @@
 
 ###source_screen_name
 
-- 作用: 指定第一个用户的loginname
+- 作用: 指定第一个用户的screen_name
 
-- 字段说明: 必选
+- 格式: `source_screen_name=screen_name`
+
+- 字段说明: source_screen_name/source_id必选其一
 
 ###target_screen_name
 
-- 作用: 指定第二个用户的loginname
+- 作用: 指定第二个用户的screen_name
 
-- 字段说明: 必选
+- 格式: `target_screen_name=screen_name`
+
+- 字段说明: target_screen_name/target_id必选其一
+
+###source_id
+
+- 作用: 指定第一个用户的id
+
+- 格式: `source_id=screen_id`
+
+- 字段说明: source_screen_name/source_id必选其一
+
+###target_id
+
+- 作用: 指定第二个用户的id
+
+- 格式: `target_id=screen_id`
+
+- 字段说明: target_screen_name/target_id必选其一
 
 ##返回结果
 
