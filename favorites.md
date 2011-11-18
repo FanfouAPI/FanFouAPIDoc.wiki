@@ -1,10 +1,10 @@
-#GET /favorites/list
+#GET /favorites
 
 浏览指定用户收藏消息(未设置隐私用户或登录用户好友)
 
 ##路径
 
-    http://api.fanfou.com/favorites/list/id.[json|xml|rss]
+    http://api.fanfou.com/favorites/id.[json|xml|rss]
 
 ##调用方法
 
@@ -16,7 +16,7 @@
 
 - 作用: 目标用户的id
 
-- 格式: `http://api.fanfou.com/favorites/list/id.[json|xml|rss]`
+- 格式: `http://api.fanfou.com/favorites/id.[json|xml|rss]`
 
 - 字段说明: 可选
 

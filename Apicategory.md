@@ -1,3 +1,4 @@
+
 #API Resources
 
 
@@ -16,6 +17,13 @@ search 相关API
 <td><a href="search.public-timeline">GET /search/public_timeline
 </a></td>
 <td>搜索全站消息(未设置隐私用户的消息)
+</td>
+</tr>
+
+<tr>
+<td><a href="search.users">GET /search/users
+</a></td>
+<td>搜索全站用户(未设置隐私用户)
 </td>
 </tr>
 
@@ -271,16 +279,16 @@ favorites 相关API
 </tr>
 
 <tr>
-<td><a href="favorites.create">POST /favorites/create
+<td><a href="favorites">GET /favorites
 </a></td>
-<td>收藏消息(当前用户关注者和未设置隐私用户发出的消息)
+<td>浏览指定用户收藏消息(未设置隐私用户或登录用户好友)
 </td>
 </tr>
 
 <tr>
-<td><a href="favorites.list">GET /favorites/list
+<td><a href="favorites.create">POST /favorites/create
 </a></td>
-<td>浏览指定用户收藏消息(未设置隐私用户或登录用户好友)
+<td>收藏消息(当前用户关注者和未设置隐私用户发出的消息)
 </td>
 </tr>
 
