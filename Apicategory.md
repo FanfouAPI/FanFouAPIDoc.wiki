@@ -1,4 +1,3 @@
-
 #API Resources
 
 
@@ -119,13 +118,6 @@ account 相关API
 <td><a href="account.verify-credentials">GET/POST /account/verify_credentials
 </a></td>
 <td>检查用户名密码是否正确
-</td>
-</tr>
-
-<tr>
-<td><a href="account.update-location">POST /account/update_location
-</a></td>
-<td>通过 API 更新用户地理位置
 </td>
 </tr>
 
