@@ -37,6 +37,10 @@ oauth_token=8ldIZyxQeVrFZXFOZH5tAwj6vzJYuLQpl0WUEYtWc&oauth_token_secret=x6qpRnl
 用户得到Request  Token后需要获得用户的授权，才能表示此Request Token 是合法的
 
 应用需要将浏览器重定向至 http://fanfou.com/oauth/authorize?oauth_token=request_token&oauth_callback=callback_url
+或者
+http://m.fanfou.com/oauth/authorize?oauth_token=request_token&oauth_callback=callback_url
+
+采用m.fanfou.com/oauth/authorize或者fanfou.com/oauth/authorize作为获取用户授权地址都是可行的，如果用户从手机浏览器访问，建议采用http://m.fanfou.com作为获取授权地址.
 
 ### oauth_token
 上一步获得的Request Token
