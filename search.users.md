@@ -1,6 +1,6 @@
 #GET /search/users
 
-搜索全站用户(未设置隐私用户)
+搜索全站用户(只返回其中未被ban掉的用户)
 
 ##路径
 
@@ -72,13 +72,87 @@
 
     * json格式
 
+        `json格式解释请见下方示例`
         返回一个由`user object`组成的数组，`user object`的格式参见[[users.show]]
 
             {
-                user_0,
-                user_1,
-                user_2,
-                user_3,
-                user_4,
-                ...
+                'total_number': total_number,
+                'users': {
+                    user_0,
+                    user_1,
+                    user_2,
+                    user_3,
+                    user_4,
+                    ...
+                }
             }
+
+##示例
+
+###请求URL
+
+``GET http://api.fanfou.com/search/users.json?q=fanfou``
+
+###返回结果
+    {
+        users: [{"id": "test",
+                 "name": "测试昵称",
+                 "screen_name": "测试昵称",
+                 "location": "北京 海淀区",
+                 "gender": "男",
+                 "birthday": "2105-03-11",
+                 "description": "测试帐号",
+                 "profile_image_url": "http://avatar3.fanfou.com/s0/00/5n/sk.jpg?1320913295",
+                 "profile_image_url_large": "http://avatar3.fanfou.com/l0/00/5n/sk.jpg?1320913295",
+                 "url": "http://fanfou.com/test",
+                 "protected": true,
+                 "followers_count": 9,
+                 "friends_count": 16,
+                 "favourites_count": 23,
+                 "statuses_count": 124,
+                 "following": false,
+                 "notifications": false,
+                 "created_at": "Sat Jun 09 23:56:33 +0000 2007",
+                 "utc_offset": 28800,
+                 "profile_background_color": "#ffffe5",
+                 "profile_text_color": "#004040",
+                 "profile_link_color": "#ff0000",
+                 "profile_sidebar_fill_color": "#ffefbf",
+                 "profile_sidebar_border_color": "#ffac80",
+                 "profile_background_image_url": "http://avatar.fanfou.com/b0/00/5n/sk_1320749993.jpg",
+                 "profile_background_tile": true,
+                 "status": {
+                     "created_at": "Thu Nov 10 09:37:34 +0000 2011",
+                     "id": "XRFWGErKgGI",
+                     "text": "这是神马？",
+                     "source": "<a href=\"http://abc.fanfouapps.com\" target=\"_blank\">ABC</a>",
+                     "truncated": false,
+                     "in_reply_to_lastmsg_id": "",
+                     "in_reply_to_user_id": "",
+                     "favorited": false,
+                     "in_reply_to_screen_name": ""
+                     }
+                }
+            ],
+        total_number: 86
+    }
+
+###字段说明
+
+<table>
+    <tr>
+        <td>字段返回值</td>
+        <td>字段类型</td>
+        <td>字段说明</td>
+    </tr>
+    <tr>
+        <td>users</td>
+        <td>object array</td>
+        <td>用户信息，格式参见<a href="users.show">users.show</a></td>
+    </tr>
+    <tr>
+        <td>total_number</td>
+        <td>int</td>
+        <td>搜索结果的个数</td>
+    </tr>
+</table>
