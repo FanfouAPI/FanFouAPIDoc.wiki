@@ -21,8 +21,8 @@ x_auth_mode: 标识字段，填入"client_auth" 即可
 import sys, urllib, oauth, re
 from urllib2 import Request, urlopen
 
-consumer_key = '...'   # 应用key
-consumer_secret = '...'  # 应用secret
+consumer_key = '...'   # api key
+consumer_secret = '...'  # api secret
 access_token_url = 'http://fanfou.com/oauth/access_token'
 verify_url = 'http://api.fanfou.com/account/verify_credentials.xml'
 
@@ -36,7 +36,7 @@ def request_to_header(request, realm=''):
                 auth_header += ', %s="%s"' % (k, oauth.escape(str(v)))
     return {'Authorization': auth_header}
 
-# 从command line 参数获得用户名和密码
+# get username and password from command line 
 username = sys.argv[1]
 passwd = sys.argv[2]
 
@@ -58,7 +58,7 @@ headers=request_to_header(request)
 
 resp = urlopen(Request(access_token_url, headers=headers))
 token = resp.read()
-print token  # 已经获得access_token
+print token  # access_token got
 
 m = re.match(r'oauth_token=(?P<key>[^&]+)&oauth_token_secret=(?P<secret>[^&]+)', token)
 if m:
