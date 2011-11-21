@@ -17,7 +17,7 @@ x_auth_mode: 标识字段，填入"client_auth" 即可
 实例代码
 --------
 
-<pre>
+```
 import sys, urllib, oauth, re
 from urllib2 import Request, urlopen
 
@@ -71,4 +71,4 @@ if m:
     resp = urlopen(Request(verify_url, headers=headers))
     resp = resp.read()
     print resp
-</pre>
+```
