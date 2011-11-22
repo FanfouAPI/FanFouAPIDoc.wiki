@@ -3,7 +3,7 @@
 
 最新更改
 -----
-
+* 2011-11-22 新增了两个私信API, [[direct-messages.conversation-list]] [[direct-messages.conversation]]
 * 2011-11-22 新增了接口访问频次的限制的文档说明。
 * 2011-11-21 新增了用户授权地址 http://m.fanfou.com/oauth/authorize, 手机浏览器用户可以被重定向到这个地址授权。
 
