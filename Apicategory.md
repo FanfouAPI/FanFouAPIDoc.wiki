@@ -23,7 +23,7 @@ search 相关API
 <tr>
 <td><a href="search.users">GET /search/users
 </a></td>
-<td>搜索全站用户(未设置隐私用户)
+<td>搜索全站用户(只返回其中未被ban掉的用户)
 </td>
 </tr>
 
@@ -464,9 +464,23 @@ direct-messages 相关API
 </tr>
 
 <tr>
+<td><a href="direct-messages.conversation">GET /direct_messages/conversation
+</a></td>
+<td>以对话的形式返回当前用户与某用户的私信
+</td>
+</tr>
+
+<tr>
 <td><a href="direct-messages.new">POST /direct_messages/new
 </a></td>
 <td>发送私信
+</td>
+</tr>
+
+<tr>
+<td><a href="direct-messages.conversation-list">GET /privete_messages/conversation_list
+</a></td>
+<td>以对话的形式返回当前用户的私信列表
 </td>
 </tr>
 
