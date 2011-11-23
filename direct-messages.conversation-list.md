@@ -115,7 +115,8 @@
                             }
                 },
         otherid: "zengke",
-        msg_num: 11
+        msg_num: 11,
+        new_conv: true
         }
     ]
 
@@ -141,5 +142,10 @@
         <td>msg_num</td>
         <td>int</td>
         <td>此对话中私信数量</td>
+    </tr>
+    <tr>
+        <td>new_conv</td>
+        <td>boolean</td>
+        <td>此对话中是否包含未读私信</td>
     </tr>
 </table>
