@@ -85,3 +85,9 @@
     * json格式
 
         返回发送完成的消息，详细格式参见[[statuses.show]]
+
+###失败
+
+- HTTP Status Code
+
+    `400 Bad Request HTTP/1.1`

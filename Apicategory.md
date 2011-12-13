@@ -27,6 +27,13 @@ search 相关API
 </td>
 </tr>
 
+<tr>
+<td><a href="search.user-timeline">GET /search/user_timeline
+</a></td>
+<td>搜索指定用户消息
+</td>
+</tr>
+
 </table>
 
 
@@ -320,9 +327,30 @@ friendships 相关API
 </tr>
 
 <tr>
+<td><a href="friendships.requests">GET /friendships/requests
+</a></td>
+<td>查询Follow请求.
+</td>
+</tr>
+
+<tr>
+<td><a href="friendships.deny">POST /friendships/deny
+</a></td>
+<td>拒绝好友请求
+</td>
+</tr>
+
+<tr>
 <td><a href="friendships.exists">GET /friendships/exists
 </a></td>
 <td>查询两个用户之间是否有follow关系 如果user_a关注user_b则返回 true, 否则返回false.
+</td>
+</tr>
+
+<tr>
+<td><a href="friendships.accept">POST /friendships/accept
+</a></td>
+<td>接受好友请求
 </td>
 </tr>
 
