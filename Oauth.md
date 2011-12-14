@@ -49,8 +49,6 @@ http://m.fanfou.com/oauth/authorize?oauth_token=request_token&oauth_callback=cal
 
 如果应用是桌面客户端等非网站程序，则可以采用带PIN码的authorize过程，将oauth_callback的值设置为oob（out of band）即可.
 
-
-
 使用授权后的Request Token换取Access Token
 --------
 此处方法应该写在上述回调URL oauth_callback
@@ -78,7 +76,8 @@ oauth_token=891212-3MdIZyxPeVsFZXFOZj5tAwj6vzJYuLQplzWUmYtWd&oauth_token_secret=
 
 使用PIN码获得授权
 --------
-如果应用是桌面程序，不方便实现oauth_callback, 则可以使用带PIN码授权的方案。
+如果应用是桌面程序，不方便实现oauth_callback, 则可以使用带PIN码授权的方案。基本步骤如下
+
 1. 程序在调用饭否服务器的/oauth/authorize时，将oauth_callback的值设置为oob(Out Of Band)传递给服务器，服务器则知道应用将采用OOB方式
 1. 当用户点击授权页面的“愿意”　按钮后，服务器将显示一个写有随机授权码的页面，用户可以copy此字串
 1. 应用应该实现一个用以输入授权码(pin)的输入框，获得用户输入的pin码，将其填入参数oauth_verifier发送/oauth/access_token请求以获得access_token, 其余过程同上一节一致。
