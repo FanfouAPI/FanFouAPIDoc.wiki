@@ -5,7 +5,7 @@
 认证流程和访问流程
 -------
 1. 获取未授权的Request Token
-1. 请求用户授权Request Token
+1. 请求用户授权Request Token，有回调url和pin码两种返回形式。
 1. 使用授权后的Request Token换取Access Token
 1. 使用 Access Token 访问饭否API
 
@@ -47,6 +47,8 @@ http://m.fanfou.com/oauth/authorize?oauth_token=request_token&oauth_callback=cal
 ### oauth_callback
 一个回调URL, 当用户同意授权给应用时，饭否服务器会使用户的浏览器再重定向到地址oauth_callbck?oauth_token=request_token 进行下一步操作。
 
+如果应用是桌面客户端等非网站程序，则可以采用带PIN码的authorize过程，将oauth_callback的值设置为oob（out of band）即可.
+
 使用授权后的Request Token换取Access Token
 --------
 此处方法应该写在上述回调URL oauth_callback
@@ -60,9 +62,9 @@ http://m.fanfou.com/oauth/authorize?oauth_token=request_token&oauth_callback=cal
 <tr><td>oauth_signature_method</td><td>签名方法，目前只支持HMAC-SHA1</td></tr>
 <tr><td>oauth_signature</td><td>签名值，签名方法见[[OAuthSignature]]</td></tr>
 <tr><td>oauth_timestamp</td><td>时间戳，取当前时间</td></tr>
+<tr><td>oauth_verifier</td><td>[可选]授权码 </td></tr>
 <tr><td>oauth_nonce</td><td>单次值，随机的字符串，防止重复请求</td></tr>
 </table>
-
 
 ### 响应
 * 如果失败，返回HTTP code 401, 并附上错误的说明, 详情请见 [[OAuthErrors]]
@@ -71,6 +73,14 @@ http://m.fanfou.com/oauth/authorize?oauth_token=request_token&oauth_callback=cal
 oauth_token=891212-3MdIZyxPeVsFZXFOZj5tAwj6vzJYuLQplzWUmYtWd&oauth_token_secret=x6qpRnlEmW9JbQn4PQVVeVG8ZLPEx6A0TOebgwcuA
 </pre>
 应用需要保存Access Token并凭此访问饭否API
+
+使用PIN码获得授权
+--------
+如果应用是桌面程序，不方便实现oauth_callback, 则可以使用带PIN码授权的方案。基本步骤如下
+
+1. 程序在调用饭否服务器的/oauth/authorize时，将oauth_callback的值设置为oob(Out Of Band)传递给服务器，服务器则知道应用将采用OOB方式
+1. 当用户点击授权页面的“愿意”　按钮后，服务器将显示一个写有随机授权码的页面，用户可以copy此字串
+1. 应用应该实现一个用以输入授权码(pin)的输入框，获得用户输入的pin码，将其填入参数oauth_verifier发送/oauth/access_token请求以获得access_token, 其余过程同上一节一致。
 
 使用Access Token访问饭否API
 --------
