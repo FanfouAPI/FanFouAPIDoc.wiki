@@ -137,6 +137,13 @@ account 相关API
 </tr>
 
 <tr>
+<td><a href="account.update-profile-image">POST /account/update_profile_image
+</a></td>
+<td>通过 API 更新用户头像
+</td>
+</tr>
+
+<tr>
 <td><a href="account.rate-limit-status">GET /account/rate_limit_status
 </a></td>
 <td>获取 API 限制

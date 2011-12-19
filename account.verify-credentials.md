@@ -24,6 +24,14 @@
 
 - 字段说明: 可选
 
+###format
+
+- 作用: 当format=html时,返回消息中@提到的用户,网址等输出html链接
+
+- 格式: format=html
+
+- 字段说明: 可选
+
 ###callback
 
 - 作用: 当使用json格式时,生成的json对象将作为参数传给指定的javascript函数
