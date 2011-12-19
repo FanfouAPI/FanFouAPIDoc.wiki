@@ -18,7 +18,7 @@
 
 - 格式: `count=user_count`
 
-- 字段说明: 可选, count 取值范围1至20
+- 字段说明: 可选, count 取值范围1至60
 
 ###page
 
