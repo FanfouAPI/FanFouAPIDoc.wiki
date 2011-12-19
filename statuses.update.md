@@ -56,6 +56,22 @@
 
 - 字段说明: 可选, source应为英文字符串
 
+###mode
+
+- 作用: 当`mode=default`(默认)时,返回消息中用户信息包含用户自定义profile.`mode=lite`, profile不会包含在返回信息中
+
+- 格式: `mode=[default|lite]`
+
+- 字段说明: 可选
+
+###format
+
+- 作用: 当format=html时,返回消息中@提到的用户,网址等输出html链接
+
+- 格式: format=html
+
+- 字段说明: 可选
+
 ###location
 
 - 作用: 发布消息的地点
