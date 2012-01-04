@@ -17,6 +17,7 @@ base_string的构成由如下几部分组成
 
 
 参与请求的参数规则如下, basestring的构成比较重要，很多应用遇到的问题也来源于此.
+
 * 如果请求存在Authorization的Header并且以OAuth开头，则其随后的参数, 所有的名字以oauth_　和xauth_(用于XAuth)开头的参数都参与签名
 * 如果请求是GET, 则QueryString中所有的参数都参与签名
 * 如果请求是POST并且，Content-Type是application/x-www-form-urlencoded, 则所有的POST参数需要参加签名
