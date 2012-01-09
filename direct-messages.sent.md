@@ -38,7 +38,7 @@
 
 ###max_id
 
-- 作用: 只返回id小于`max_id`的私信
+- 作用: 只返回id小于等于`max_id`的私信
 
 - 格式: `max_id=msg_id`
 

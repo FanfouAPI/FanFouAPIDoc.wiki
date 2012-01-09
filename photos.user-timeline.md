@@ -30,7 +30,7 @@
 
 ###max_id
 
-- 作用: 只返回图片id小于`max_id`的图片
+- 作用: 只返回图片id小于等于`max_id`的图片
 
 - 格式: `max_id=msg_id`
 

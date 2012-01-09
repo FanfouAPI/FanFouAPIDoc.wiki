@@ -28,11 +28,27 @@
 
 - 字段说明: 可选, count 取值范围1至60
 
+###page
+
+- 作用: 指定返回结果的页码
+
+- 格式: `page=page_id`
+
+- 字段说明: 可选
+
 ###max_id
 
-- 作用: 只返回id小于`max_id`的私信
+- 作用: 只返回id小于等于`max_id`的私信
 
 - 格式: `max_id=msg_id`
+
+- 字段说明: 可选
+
+###since_id
+
+- 作用: 只返回id大于`since_id`的私信
+
+- 格式: `since_id=msg_id`
 
 - 字段说明: 可选
 

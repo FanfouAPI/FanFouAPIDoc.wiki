@@ -30,7 +30,7 @@
 
 ###max_id
 
-- 作用: 只返回消息id小于`max_id`的消息
+- 作用: 只返回消息id小于等于`max_id`的消息
 
 - 格式: `max_id=msg_id`
 
