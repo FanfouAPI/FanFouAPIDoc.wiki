@@ -158,7 +158,8 @@
                 }
         "photo": {"imageurl":"http://photo.fanfou.com/m0/02/f2/7q_317973.jpg",
                   "thumburl":"http://photo.fanfou.com/t0/02/f2/7q_317973.jpg",
-                  "largeurl":"http://photo.fanfou.com/n0/02/f2/7q_317973.jpg"
+                  "largeurl":"http://photo.fanfou.com/n0/02/f2/7q_317973.jpg",
+                  "smallurl":"http://photo.fanfou.com/s0/02/f2/7q_317973.jpg"
                  }
     }
 
@@ -268,5 +269,10 @@
         <td>largeurl</td>
         <td>string</td>
         <td>图片原图地址</td>
+    </tr>
+    <tr>
+        <td>smallurl</td>
+        <td>string</td>
+        <td>图片小图地址</td>
     </tr>
 </table>
