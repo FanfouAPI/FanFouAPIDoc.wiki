@@ -96,9 +96,23 @@ users 相关API
 </tr>
 
 <tr>
+<td><a href="users.taged">GET /users/taged
+</a></td>
+<td>返回标记为指定标签的用户列表
+</td>
+</tr>
+
+<tr>
 <td><a href="users.show">GET /users/show
 </a></td>
 <td>返回好友或未设置隐私用户的信息
+</td>
+</tr>
+
+<tr>
+<td><a href="users.tag-list">GET /users/tag_list
+</a></td>
+<td>获取用户标签列表
 </td>
 </tr>
 
@@ -432,7 +446,7 @@ statuses 相关API
 <tr>
 <td><a href="statuses.replies">GET /statuses/replies
 </a></td>
-<td>显示回复/提到指定用户的20条消息(未设置隐私用户和登录用户好友的消息)
+<td>显示回复/提到当前用户的20条消息(未设置隐私用户和登录用户好友的消息)
 </td>
 </tr>
 
