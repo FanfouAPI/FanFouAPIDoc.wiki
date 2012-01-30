@@ -96,7 +96,7 @@ users 相关API
 </tr>
 
 <tr>
-<td><a href="users.taged">GET /users/taged
+<td><a href="users.tagged">GET /users/tagged
 </a></td>
 <td>返回标记为指定标签的用户列表
 </td>

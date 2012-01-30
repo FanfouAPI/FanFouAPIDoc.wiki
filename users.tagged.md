@@ -1,10 +1,10 @@
-#GET /users/taged
+#GET /users/tagged
 
 返回标记为指定标签的用户列表
 
 ##路径
 
-    http://api.fanfou.com/users/taged.[json|xml]
+    http://api.fanfou.com/users/tagged.[json|xml]
 
 ##调用方法
 
