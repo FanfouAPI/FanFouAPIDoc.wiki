@@ -96,7 +96,7 @@ users 相关API
 </tr>
 
 <tr>
-<td><a href="users.taged">GET /users/taged
+<td><a href="users.tagged">GET /users/tagged
 </a></td>
 <td>返回标记为指定标签的用户列表
 </td>
@@ -120,6 +120,20 @@ users 相关API
 <td><a href="users.followers">GET /users/followers
 </a></td>
 <td>返回用户的最近登录的关注者
+</td>
+</tr>
+
+<tr>
+<td><a href="users.recommendation">GET /users/recommendation
+</a></td>
+<td>返回系统推荐的好友
+</td>
+</tr>
+
+<tr>
+<td><a href="users.cancel-recommendation">POST /users/cancel_recommendation
+</a></td>
+<td>忽略系统推荐的好友
 </td>
 </tr>
 
@@ -446,7 +460,7 @@ statuses 相关API
 <tr>
 <td><a href="statuses.replies">GET /statuses/replies
 </a></td>
-<td>显示回复/提到当前用户的20条消息(未设置隐私用户和登录用户好友的消息)
+<td>显示回复当前用户的20条消息(未设置隐私用户和登录用户好友的消息)
 </td>
 </tr>
 
@@ -482,6 +496,13 @@ statuses 相关API
 <td><a href="statuses.context-timeline">GET /statuses/context_timeline
 </a></td>
 <td>按照时间先后顺序显示消息上下文(好友和未设置隐私用户的消息)
+</td>
+</tr>
+
+<tr>
+<td><a href="statuses.mentions">GET /statuses/mentions
+</a></td>
+<td>显示回复/提到当前用户的20条消息(未设置隐私用户和登录用户好友的消息)
 </td>
 </tr>
 
