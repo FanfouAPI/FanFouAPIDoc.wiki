@@ -87,7 +87,48 @@
                 }
             }
 
+    * xml格式
+
+        `xml格式解释请见下方示例`
+
 ##示例
+
+###请求URL
+
+``GET http://api.fanfou.com/search/users.xml?q=fanfou&count=1``
+
+###返回结果
+
+    <?xml version="1.0" encoding="UTF-8"?>
+    <users total-unmber="26">
+    	<user>
+			<id>fanfou0</id>
+			<name>fanfou</name>
+			<screen_name>fanfou</screen_name>
+			<location></location>
+			<gender></gender>
+			<birthday></birthday>
+			<description><![CDATA[]]></description>
+			<profile_image_url>http://avatar.fanfou.com/s0/00/00/00.jpg</profile_image_url>
+			<url><![CDATA[]]></url>
+			<protected>false</protected>
+			<friends_count>0</friends_count>
+			<followers_count>0</followers_count>
+			<favourites_count>0</favourites_count>
+			<statuses_count>0</statuses_count>
+			<created_at>Thu May 17 05:20:23 +0000 2007</created_at>
+			<utc_offset>28800</utc_offset>
+			<notifications>false</notifications>
+			<following>false</following>
+<profile_background_color>#acdae5</profile_background_color>
+			<profile_text_color>#222222</profile_text_color>
+			<profile_link_color>#0066cc</profile_link_color>
+			<profile_sidebar_fill_color>#e2f2da</profile_sidebar_fill_color>
+			<profile_sidebar_border_color>#b2d1a3</profile_sidebar_border_color>
+			<profile_background_image_url>/static/img/bg/0.png</profile_background_image_url>
+			<profile_background_tile>true</profile_background_tile>
+		</user>
+	</users>
 
 ###请求URL
 
