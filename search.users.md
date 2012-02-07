@@ -120,7 +120,7 @@
 			<utc_offset>28800</utc_offset>
 			<notifications>false</notifications>
 			<following>false</following>
-<profile_background_color>#acdae5</profile_background_color>
+            <profile_background_color>#acdae5</profile_background_color>
 			<profile_text_color>#222222</profile_text_color>
 			<profile_link_color>#0066cc</profile_link_color>
 			<profile_sidebar_fill_color>#e2f2da</profile_sidebar_fill_color>
