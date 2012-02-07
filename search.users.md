@@ -100,7 +100,7 @@
 ###返回结果
 
     <?xml version="1.0" encoding="UTF-8"?>
-    <users total-unmber="26">
+    <users total-number="26">
     	<user>
 			<id>fanfou0</id>
 			<name>fanfou</name>
