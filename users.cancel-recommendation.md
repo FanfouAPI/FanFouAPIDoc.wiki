@@ -1,10 +1,10 @@
-#POST /users/cancel_recommendation
+#POST /2/users/cancel_recommendation [Ver 2.0]
 
 忽略系统推荐的好友
 
 ##路径
 
-	http://api.fanfou.com/users/cancel_recommendation.[json|xml]
+	http://api.fanfou.com/2/users/cancel_recommendation.[json|xml]
 
 ##调用方法
 

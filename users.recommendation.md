@@ -1,10 +1,10 @@
-#GET /users/recommendation
+#GET /2/users/recommendation [Ver 2.0]
 
 返回系统推荐的好友
 
 ##路径
 
-    http://api.fanfou.com/users/recommendation.[json|xml|rss]
+    http://api.fanfou.com/2/users/recommendation.[json|xml|rss]
 
 ##调用方法
 
