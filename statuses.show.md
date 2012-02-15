@@ -118,6 +118,7 @@
     {
         "created_at": "Wed Nov 09 07:15:21 +0000 2011",
         "id": "UcIlC04F2pQ",
+        "rawid": 123456,
         "text": "看看",
         "source": "网页",
         "truncated": false,
@@ -179,6 +180,11 @@
         <td>id</td>
         <td>string</td>
         <td>消息id</td>
+    </tr>
+    <tr>
+        <td>rawid</td>
+        <td>int</td>
+        <td>消息序列号（可用于排序）</td>
     </tr>
     <tr>
         <td>text</td>
