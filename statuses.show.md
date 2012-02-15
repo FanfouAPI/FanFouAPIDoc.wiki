@@ -126,6 +126,7 @@
         "in_reply_to_user_id": "",
         "in_reply_to_screen_name": "",
         "repost_status_id": "gcIghPhCxQ",
+        "repost_status": "转发的消息详情",
         "repost_user_id": "clock",
         "repost_screen_name": "钟钟",
         "favorited": false,
@@ -216,6 +217,11 @@
         <td>repost_status_id</td>
         <td>string</td>
         <td>转发的消息id</td>
+    </tr>
+    <tr>
+        <td>repost_status</td>
+        <td>object</td>
+        <td>转发的消息详细信息</td>
     </tr>
     <tr>
         <td>repost_user_id</td>
