@@ -253,6 +253,6 @@
     <tr>
         <td>in_reply_to</td>
         <td>object</td>
-        <td>回复的私信, 详情参见<a href="./direct_messages.new">Direct_messages New</a></td>
+        <td>回复的私信, 详情参见<a href="./direct-messages.new">Direct_messages New</a></td>
     </tr>
 </table>
