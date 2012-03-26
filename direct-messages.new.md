@@ -134,7 +134,7 @@
                       "profile_sidebar_fill_color": "#e2f2da",
                       "profile_sidebar_border_color": "#b2d1a3",
                       "profile_background_image_url": "http:\/\/avatar.fanfou.com\/b0\/00\/3z\/3k_1308411449.jpg",
-                      "profile_background_tile": true }
+                      "profile_background_tile": true },
          "in_reply_to": {"id": "2077",
                          "text": "reply_direct_message",
                          "sender_id": "lisztli",
