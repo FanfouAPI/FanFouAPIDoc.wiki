@@ -4,7 +4,7 @@
 * 用户授权只采用oauth2.0
 * 域名 api2.fanfou.com
 * 返回格式只使用json, api不用再带json后缀名
-* 比较彻底的[REST](http://en.wikipedia.org/wiki/Representational_state_transfer)风格
+* API设计上比较彻底的[REST](http://en.wikipedia.org/wiki/Representational_state_transfer)风格
 * 新功能的API只添加在api2中，原则上原来的API将不改动.
 * userid和statusid等直接用数字，不再encrypt
 
