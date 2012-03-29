@@ -3,6 +3,7 @@
 
 最新更改
 -----
+* 2012-03-29 新API版本的设计草稿[[API2]].
 * 2011-11-22 用户搜索[[search.users]]可以工作.
 * 2011-11-22 新增了两个私信API, 对话列表[[direct-messages.conversation-list]] 和对话　[[direct-messages.conversation]]
 * 2011-11-22 新增了接口访问频次的限制的文档说明。
