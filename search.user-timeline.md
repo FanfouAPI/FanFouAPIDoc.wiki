@@ -6,7 +6,7 @@
 
 如果format=html， keyword 会表示为 `<b>keyword</b>`
 
-如果format!=html， keyword 会表示为 &lt;strong&gt;keyword&lt;/strong&gt;
+如果format!=html， keyword 会表示为 `&lt;strong&gt;keyword&lt;/strong&gt;`
 
 ##路径
 
