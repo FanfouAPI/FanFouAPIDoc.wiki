@@ -3,7 +3,9 @@
 搜索全站消息(未设置隐私用户的消息)
 
 返回的结果中搜索关键字会使用html标签区分出来
-如果format=html， keyword 会表示为 <b>keyword</b>
+
+如果format=html， keyword 会表示为 `<b>keyword</b>`
+
 如果format!=html， keyword 会表示为 &lt;strong&gt;keyword&lt;/strong&gt;
 
 ##路径
