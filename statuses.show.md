@@ -130,7 +130,6 @@
         "repost_user_id": "clock",
         "repost_screen_name": "钟钟",
         "favorited": false,
-        "is_self": false,
         "user": {"id": "superisaac",
                  "name": "杲i杲",
                  "screen_name": "杲i杲",
