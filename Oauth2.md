@@ -39,7 +39,7 @@ AuthorizeURL?redirect_uri=$redirect_uri&response_type=code&client_id=$client_id
 例如：
 
 ```
-http://fanfou.com/oauth2/authorize?redirect_uri=http%3A%2F%2Flocalhost%3A8080%2Foauth2%2Fauthorize&response_type=code&client_id=36ba8914e5f2b8888f965a507fc3928c
+https://fanfou.com/oauth2/authorize?redirect_uri=http%3A%2F%2Flocalhost%3A8080%2Foauth2%2Fauthorize&response_type=code&client_id=36ba8914e5f2b8888f965a507fc3928c
 ```
 
 饭否提供了一个“使用饭否帐号登录”的图标， 开发者可以使用这个图标来提示用户登录
@@ -117,12 +117,12 @@ access_results = json.loads(body)
 
 ### 使用refresh token来刷新access token
 
-出于安全考虑，`access_token`的有效期被设置为3600秒，超过这个时间之后，`access_token`便无法继续使用，这时候需要使用服务器返回的`refresh_token`来刷新`access_token`, 刷新的方法是向`http://fanfou.com/oauth2.token`使用`POST`方法发送如下字段`client_id`、`client_secret`、`redirect_uri`、`grant_type`和`refresh_token`。
+出于安全考虑，`access_token`的有效期被设置为3600秒，超过这个时间之后，`access_token`便无法继续使用，这时候需要使用服务器返回的`refresh_token`来刷新`access_token`, 刷新的方法是向`https://fanfou.com/oauth2.token`使用`POST`方法发送如下字段`client_id`、`client_secret`、`redirect_uri`、`grant_type`和`refresh_token`。
 
 例如：
 
 ```
-curl "http://lcff.com/oauth2.token" -d"client_id=36ba8914e5f2b8888f965a507fc3928c&client_secret=d0b8ff1f91964453b542bbcfb0c447c0&redirect_uri=http://localhost:8080/oauth2/authorize&grant_type=refresh_token&refresh_token=~68NKILzDyRs-82671540cdf1f716a87a9d95c2fbce0a"
+curl "https://fanfou.com/oauth2.token" -d"client_id=36ba8914e5f2b8888f965a507fc3928c&client_secret=d0b8ff1f91964453b542bbcfb0c447c0&redirect_uri=http://localhost:8080/oauth2/authorize&grant_type=refresh_token&refresh_token=~68NKILzDyRs-82671540cdf1f716a87a9d95c2fbce0a"
 ```
 
 如果参数全部正确无误，服务器则会返回新的`access_token`和`refresh_token`（因为`refresh_token`也会1209600秒之后过期），应用应该使用返回的值替换旧的token。
