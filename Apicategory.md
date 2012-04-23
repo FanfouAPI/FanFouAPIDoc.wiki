@@ -192,6 +192,20 @@ account 相关API
 </td>
 </tr>
 
+<tr>
+<td><a href="account.update-notify-num">POST /account/update_notify_num
+</a></td>
+<td>向饭否更新当前app上的新提醒数量
+</td>
+</tr>
+
+<tr>
+<td><a href="account.notify-num">GET /account/notify_num
+</a></td>
+<td>获取当前app上的新提醒数量
+</td>
+</tr>
+
 </table>
 
 
