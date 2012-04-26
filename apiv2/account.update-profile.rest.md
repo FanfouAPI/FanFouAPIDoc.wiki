@@ -31,8 +31,8 @@ email |指定电子邮件 |字符串 |可选
 
 - 使用方法
 
-```
-curl -X PUT "api2.lcff.com/account/profile?oauth_token=$oauth_token" -d"description=my_desc&location=Peking&website=nimei.org" | python -mjson.tool
+```bash
+curl -X PUT "api2.fanfou.com/account/profile?oauth_token=$oauth_token" -d"description=my_desc&location=Peking&website=nimei.org" | python -mjson.tool
 ```
 
 - 返回值
