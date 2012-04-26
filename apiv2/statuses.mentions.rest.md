@@ -4,7 +4,7 @@
 
 ##路径
 
-	http://api2.fanfou.com/statuses/mentions/
+	http://rest.fanfou.com/statuses/mentions/
 
 ##调用方法
 	
@@ -26,7 +26,7 @@ max_id|只返消息id小于等于此id的消息|max_id=msgid  |可选
 - 使用方法
 
 ```bash
-curl -X GET "api2.fanfou.com/statuses/mentions/?oauth_token=oauth_token&count=4&max_id=20119896&since_id=20119735" | python -mjson.tool
+curl -X GET "rest.fanfou.com/statuses/mentions/?oauth_token=oauth_token&count=4&max_id=20119896&since_id=20119735" | python -mjson.tool
 ```
 
 - 返回值

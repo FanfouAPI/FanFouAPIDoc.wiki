@@ -1,10 +1,10 @@
-#GET /users/userid/
+#GET /users/:userid
 
 显示指定的用户
 
 ##路径
 
-	http://api2.fanfou.com/users/userid/
+	http://rest.fanfou.com/users/:userid
 
 ##调用方法
 	
@@ -14,7 +14,7 @@
 
         |作用       |格式       |字段说明
 --------|-----------|-----------|------------
-userid     |指定用户id(@~me表示当前登录用户)| |必选，必须带末尾的'/'
+:userid     |指定用户id(@~me表示当前登录用户)| |必选
 
 ##返回值：
 
@@ -23,7 +23,7 @@ userid     |指定用户id(@~me表示当前登录用户)| |必选，必须带末
 - 使用方法
 
 ```bash
-curl -X GET "api2.fanfou.com/users/@~me/?oauth_token=oauth_token" | python -mjson.tool
+curl -X GET "rest.fanfou.com/users/@~me?oauth_token=oauth_token" | python -mjson.tool
 ```
 
 - 返回值

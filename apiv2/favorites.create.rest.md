@@ -1,10 +1,10 @@
-#POST /favourites/statusid/
+#POST /favourites/
 
 收藏指定消息
 
 ##路径
 
-	http://api2.fanfou.com/favourites/statusid/
+	http://rest.fanfou.com/favourites/
 
 ##调用方法
 	
@@ -14,7 +14,7 @@
 
         |作用       |格式       |字段说明
 --------|-----------|-----------|------------
-statusid     |指定消息id| |必选，必须带末尾的'/'
+statusid     |指定消息id| |必选
 
 ##返回值：
 
@@ -23,7 +23,7 @@ statusid     |指定消息id| |必选，必须带末尾的'/'
 - 使用方法
 
 ```bash
-curl -X POST "api2.fanfou.com/favorites/20119452/?oauth_token=$oauth_token" | python -mjson.tool
+curl -X POST "rest.fanfou.com/favorites/?oauth_token=$oauth_token" -d"statusid=20119452" | python -mjson.tool
 ```
 
 - 返回值

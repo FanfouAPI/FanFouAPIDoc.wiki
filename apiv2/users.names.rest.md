@@ -1,10 +1,10 @@
-#GET /users/names/nickname/
+#GET /users/names/:nickname/
 
 搜索用户
 
 ##路径
 
-	http://api2.fanfou.com/users/names/nickname/
+	http://rest.fanfou.com/users/names/:nickname/
 
 ##调用方法
 	
@@ -14,7 +14,7 @@
 
         |作用       |格式       |字段说明
 --------|-----------|-----------|------------
-nickname     |用户昵称| |必选
+:nickname     |用户昵称| |必选
 count|返回结果的条数|count=user_count  |可选
 page|返回结果的页码|page=page_id  |可选
 
@@ -25,7 +25,7 @@ page|返回结果的页码|page=page_id  |可选
 - 使用方法
 
 ```bash
-curl -X GET "api2.fanfou.com/users/names/test/?oauth_token=oauth_token&page=2&count=2" | python -mjson.tool
+curl -X GET "rest.fanfou.com/users/names/test/?oauth_token=oauth_token&page=2&count=2" | python -mjson.tool
 ```
 
 - 返回值

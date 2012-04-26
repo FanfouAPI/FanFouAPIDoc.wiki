@@ -4,7 +4,7 @@
 
 ##路径
 
-	http://api2.fanfou.com/statuses/home_timeline/
+	http://rest.fanfou.com/statuses/home_timeline/
 
 ##调用方法
 	
@@ -26,7 +26,7 @@ max_id|只返消息id小于等于此id的消息|max_id=msgid  |可选
 - 使用方法
 
 ```bash
-curl -X GET "api2.fanfou.com/statuses/home_timeline/?oauth_token=oauth_token&count=2&max_id=20120032&since_id=20120029" | python -mjson.tool
+curl -X GET "rest.fanfou.com/statuses/home_timeline/?oauth_token=oauth_token&count=2&max_id=20120032&since_id=20120029" | python -mjson.tool
 ```
 
 - 返回值

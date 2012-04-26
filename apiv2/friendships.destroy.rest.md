@@ -1,10 +1,10 @@
-#DELETE /friendships/userid/
+#DELETE /friendships/:userid
 
-添加用户为好友
+删除好友
 
 ##路径
 
-	http://api2.fanfou.com/favourites/userid/
+	http://rest.fanfou.com/favourites/:userid
 
 ##调用方法
 	
@@ -14,7 +14,7 @@
 
         |作用       |格式       |字段说明
 --------|-----------|-----------|------------
-userid     |指定用户id| |必选，必须带末尾的'/'
+:userid     |指定用户id| |必选
 
 ##返回值：
 
@@ -23,7 +23,7 @@ userid     |指定用户id| |必选，必须带末尾的'/'
 - 使用方法
 
 ```bash
-curl -X DELETE "api2.fanfou.com/friendships/porco/?oauth_token=$oauth_token" | python -mjson.tool
+curl -X DELETE "rest.fanfou.com/friendships/porco?oauth_token=$oauth_token" | python -mjson.tool
 ```
 
 - 返回值

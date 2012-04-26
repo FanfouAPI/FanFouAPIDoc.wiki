@@ -1,10 +1,10 @@
-#GET /users/userid/followers/
+#GET /users/:userid/followers/
 
 返回用户的关注者
 
 ##路径
 
-	http://api2.fanfou.com/users/userid/friends/
+	http://rest.fanfou.com/users/:userid/friends/
 
 ##调用方法
 	
@@ -14,7 +14,7 @@
 
         |作用       |格式       |字段说明
 --------|-----------|-----------|------------
-userid     |指定用户id(@~me表示当前登录用户)| |必选，必须带末尾的'/'
+:userid     |指定用户id(@~me表示当前登录用户)| |必选
 count|返回结果的数量|count=msg_count  |可选, 取值范围1至60
 page|返回结果的页码|page=page_id  |可选
 
@@ -25,7 +25,7 @@ page|返回结果的页码|page=page_id  |可选
 - 使用方法
 
 ```bash
-curl -X GET "api2.fanfou.com/users/@~me/followers/?oauth_token=oauth_token&page=2&count=2" | python -mjson.tool
+curl -X GET "rest.fanfou.com/users/@~me/followers/?oauth_token=oauth_token&page=2&count=2" | python -mjson.tool
 ```
 
 - 返回值

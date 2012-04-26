@@ -4,7 +4,7 @@
 
 ##路径
 
-	http://api2.fanfou.com/statuses/public_timeline/
+	http://rest.fanfou.com/statuses/public_timeline/
 
 ##调用方法
 	
@@ -23,7 +23,7 @@ count|返回消息的条数|count=msg_count  |可选, 取值范围1至60
 - 使用方法
 
 ```bash
-curl -X GET "api2.fanfou.com/statuses/public_timeline/?oauth_token=oauth_token&count=1" | python -mjson.tool
+curl -X GET "rest.fanfou.com/statuses/public_timeline/?oauth_token=oauth_token&count=1" | python -mjson.tool
 ```
 
 - 返回值

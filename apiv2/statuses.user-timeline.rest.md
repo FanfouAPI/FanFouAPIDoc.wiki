@@ -1,10 +1,10 @@
-#GET /statuses/user_timeline/userid/
+#GET /statuses/user_timeline/:userid/
 
 显示用户发出的消息
 
 ##路径
 
-	http://api2.fanfou.com/statuses/user_timeline/userid/
+	http://rest.fanfou.com/statuses/user_timeline/:userid/
 
 ##调用方法
 	
@@ -14,7 +14,7 @@
 
         |作用       |格式       |字段说明
 --------|-----------|-----------|------------
-userid     |指定用户id(@~me表示当前登录用户)| |必选，必须带末尾的'/'
+:userid     |指定用户id(@~me表示当前登录用户)| |必选，必须带末尾的'/'
 count|返回消息的条数|count=msg_count  |可选, 取值范围1至60
 page|返回结果的页码|page=page_id  |可选
 since_id|只返消息id大于此id的消息|since_id=msgid  |可选
@@ -27,7 +27,7 @@ max_id|只返消息id小于等于此id的消息|max_id=msgid  |可选
 - 使用方法
 
 ```bash
-curl -X GET "api2.fanfou.com/statuses/user_timeline/porco/?oauth_token=oauth_token&count=2&max_id=20119925&since_id=20119570" | python -mjson.tool
+curl -X GET "rest.fanfou.com/statuses/user_timeline/porco/?oauth_token=oauth_token&count=2&max_id=20119925&since_id=20119570" | python -mjson.tool
 ```
 
 - 返回值

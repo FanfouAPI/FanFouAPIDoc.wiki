@@ -1,15 +1,14 @@
-#PUT /account/update_profile
+#PUT /account/profile
 
 通过更新用户个人资料
 
 ##路径
 
-	http://api2.fanfou.com/account/update_profile
+	http://rest.fanfou.com/account/profile
 
 ##调用方法
 	
 	PUT
-
 
 ##条件限制
 
@@ -32,7 +31,7 @@ email |指定电子邮件 |字符串 |可选
 - 使用方法
 
 ```bash
-curl -X PUT "api2.fanfou.com/account/profile?oauth_token=$oauth_token" -d"description=my_desc&location=Peking&website=nimei.org" | python -mjson.tool
+curl -X PUT "rest.fanfou.com/account/profile?oauth_token=$oauth_token" -d"description=my_desc&location=Peking&website=nimei.org" | python -mjson.tool
 ```
 
 - 返回值

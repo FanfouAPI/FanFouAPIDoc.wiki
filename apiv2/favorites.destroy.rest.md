@@ -1,10 +1,10 @@
-#DELETE /favourites/statusid/
+#DELETE /favourites/:statusid
 
 取消收藏指定消息(当前用户的收藏)
 
 ##路径
 
-	http://api2.fanfou.com/favourites/statusid/
+	http://rest.fanfou.com/favourites/:statusid
 
 ##调用方法
 	
@@ -14,7 +14,7 @@
 
         |作用       |格式       |字段说明
 --------|-----------|-----------|------------
-statusid     |指定消息id| |必选，必须带末尾的'/'
+:statusid     |指定消息id| |必选
 
 ##返回值：
 
@@ -23,7 +23,7 @@ statusid     |指定消息id| |必选，必须带末尾的'/'
 - 使用方法
 
 ```bash
-curl -X DELETE "api2.fanfou.com/favorites/20119452/?oauth_token=$oauth_token" | python -mjson.tool
+curl -X DELETE "rest.fanfou.com/favorites/20119452?oauth_token=$oauth_token" | python -mjson.tool
 ```
 
 - 返回值

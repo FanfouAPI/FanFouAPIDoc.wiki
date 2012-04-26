@@ -4,7 +4,7 @@
 
 ##路径
 
-	http://api2.fanfou.com/statuses/
+	http://rest.fanfou.com/statuses/
 
 ##调用方法
 	
@@ -25,7 +25,7 @@ phpot   |用户上传图片文件   |   |可选
 - 使用方法
 
 ```bash
-curl -X POST "api2.fanfou.com/statuses/?oauth_token=oauth_token" --form photo=@/home/liszt/Desktop/upload/j8_1736.jpg | python -mjson.tool
+curl -X POST "rest.fanfou.com/statuses/?oauth_token=oauth_token" --form photo=@/home/liszt/Desktop/upload/j8_1736.jpg | python -mjson.tool
 ```
 
 - 返回值
