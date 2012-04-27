@@ -14,21 +14,21 @@ favorites 相关API
 </tr>
 
 <tr>
-<td><a href="favorites.create.rest">POST /favourites/statusid/
+<td><a href="favorites.create.rest">POST /favourites/
 </a></td>
 <td>收藏指定消息
 </td>
 </tr>
 
 <tr>
-<td><a href="favorites.destroy.rest">DELETE /favourites/statusid/
+<td><a href="favorites.destroy.rest">DELETE /favourites/:statusid
 </a></td>
 <td>取消收藏指定消息(当前用户的收藏)
 </td>
 </tr>
 
 <tr>
-<td><a href="favorites.list.rest">GET /favourites/user_timeline/userid/
+<td><a href="favorites.list.rest">GET /favourites/user_timeline/:userid/
 </a></td>
 <td>浏览指定用户收藏消息
 </td>
@@ -48,16 +48,16 @@ friendships 相关API
 </tr>
 
 <tr>
-<td><a href="friendships.create.rest">POST /friendships/userid/
+<td><a href="friendships.create.rest">POST /friendships/
 </a></td>
 <td>添加用户为好友
 </td>
 </tr>
 
 <tr>
-<td><a href="friendships.destroy.rest">DELETE /friendships/userid/
+<td><a href="friendships.destroy.rest">DELETE /friendships/:userid
 </a></td>
-<td>添加用户为好友
+<td>删除好友
 </td>
 </tr>
 
@@ -75,7 +75,7 @@ account 相关API
 </tr>
 
 <tr>
-<td><a href="account.update-profile.rest">PUT /account/update_profile
+<td><a href="account.update-profile.rest">PUT /account/profile
 </a></td>
 <td>通过更新用户个人资料
 </td>
@@ -95,28 +95,28 @@ users 相关API
 </tr>
 
 <tr>
-<td><a href="users.show.rest">GET /users/userid/
+<td><a href="users.show.rest">GET /users/:userid
 </a></td>
 <td>显示指定的用户
 </td>
 </tr>
 
 <tr>
-<td><a href="users.friends.rest">GET /users/userid/friends/
+<td><a href="users.friends.rest">GET /users/:userid/friends/
 </a></td>
 <td>返回用户的好友
 </td>
 </tr>
 
 <tr>
-<td><a href="users.followers.rest">GET /users/userid/followers/
+<td><a href="users.followers.rest">GET /users/:userid/followers/
 </a></td>
 <td>返回用户的关注者
 </td>
 </tr>
 
 <tr>
-<td><a href="users.names.rest">GET /users/names/nickname/
+<td><a href="users.names.rest">GET /users/names/:nickname/
 </a></td>
 <td>搜索用户
 </td>
@@ -136,7 +136,7 @@ statuses 相关API
 </tr>
 
 <tr>
-<td><a href="statuses.show.rest">GET /statuses/statusesid/
+<td><a href="statuses.show.rest">GET /statuses/:statusid
 </a></td>
 <td>显示指定的消息
 </td>
@@ -164,14 +164,14 @@ statuses 相关API
 </tr>
 
 <tr>
-<td><a href="statuses.delete.rest">DELETE /statuses/statusesid/
+<td><a href="statuses.delete.rest">DELETE /statuses/:statusid
 </a></td>
 <td>删除指定的消息
 </td>
 </tr>
 
 <tr>
-<td><a href="statuses.user-timeline.rest">GET /statuses/user_timeline/userid/
+<td><a href="statuses.user-timeline.rest">GET /statuses/user_timeline/:userid/
 </a></td>
 <td>显示用户发出的消息
 </td>
