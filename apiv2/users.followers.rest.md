@@ -4,7 +4,7 @@
 
 ##路径
 
-	http://rest.fanfou.com/users/:userid/friends/
+	http://rest.fanfou.com/users/:userid/followers/
 
 ##调用方法
 	
