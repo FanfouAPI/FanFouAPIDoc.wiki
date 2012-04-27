@@ -4,7 +4,7 @@
 
 ##路径
 
-	http://rest.fanfou.com/favourites/
+	http://rest.fanfou.com/friendships/
 
 ##调用方法
 	
