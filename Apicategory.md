@@ -1,4 +1,3 @@
-
 #API Resources
 
 
@@ -562,7 +561,7 @@ direct-messages 相关API
 </tr>
 
 <tr>
-<td><a href="direct-messages.conversation-list">GET /privete_messages/conversation_list
+<td><a href="direct-messages.conversation-list">GET /direct_messages/conversation_list
 </a></td>
 <td>以对话的形式返回当前用户的私信列表
 </td>
