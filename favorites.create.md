@@ -4,7 +4,7 @@
 
 ##路径
 
-    http://api.fanfou.com/statuses/favorites/create/:id.[json|xml|rss]
+    http://api.fanfou.com/favorites/create/:id.[json|xml|rss]
 
 ##调用方法
 
@@ -18,7 +18,7 @@
 
 - 作用: 目标消息的id
 
-- 格式: `http://api.fanfou.com/statuses/favorites/create/:id.[json|xml|rss]`
+- 格式: `http://api.fanfou.com/favorites/create/:id.[json|xml|rss]`
 
 - 字段说明: 必选
 
